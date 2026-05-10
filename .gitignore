@@ -1,0 +1,41 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+build/
+local.properties
+.kotlin/
+
+# Android Build artifacts
+**/build/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Generated files
+app/src/main/res/values/generated.xml
+
+# Gradle
+.gradle/
+build/
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User-specific configurations
+captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+!debug.keystore
+
+# Google Services
+# google-services.json
+
+# Cache
+.cache/
